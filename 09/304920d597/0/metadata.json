@@ -1,0 +1,30 @@
+{
+  "cli_version": "0.4.4",
+  "checkpoint_id": "09304920d597",
+  "session_id": "3c8be941-897e-47c8-8963-9a2087c92fb1",
+  "strategy": "manual-commit",
+  "created_at": "2026-02-15T20:26:22.501082Z",
+  "branch": "main",
+  "checkpoints_count": 1,
+  "files_touched": [
+    "entire_haiku.txt"
+  ],
+  "agent": "Claude Code",
+  "token_usage": {
+    "input_tokens": 5,
+    "cache_creation_tokens": 2262,
+    "cache_read_tokens": 57425,
+    "output_tokens": 657,
+    "api_call_count": 3
+  },
+  "initial_attribution": {
+    "calculated_at": "2026-02-15T20:26:22.464554Z",
+    "agent_lines": 3,
+    "human_added": 107873206,
+    "human_modified": 0,
+    "human_removed": 0,
+    "total_committed": 107873209,
+    "agent_percentage": 0.000002781042696152666
+  },
+  "transcript_path": ".claude/projects/-Users-kevin-Dev/3c8be941-897e-47c8-8963-9a2087c92fb1.jsonl"
+}
