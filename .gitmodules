@@ -1,0 +1,3 @@
+[submodule "entire-dashboard/cli"]
+	path = entire-dashboard/cli
+	url = https://github.com/entireio/cli.git
